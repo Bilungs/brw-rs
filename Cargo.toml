@@ -1,0 +1,3 @@
+[workspace]
+members = ["engine", "shell"]
+resolver = "2"
